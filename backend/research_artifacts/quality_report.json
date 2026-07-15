@@ -1,0 +1,19 @@
+{
+  "dataset_root": "C:\\Users\\sohan\\OneDrive\\Desktop\\voice2sentiment-main\\Audio_D",
+  "manifest_rows": 13442,
+  "included_files": 13366,
+  "excluded_files": 76,
+  "segment_rows": 15762,
+  "exclude_reasons": {
+    "included": 13366,
+    "too_short": 57,
+    "cross_label_duplicate": 10,
+    "exact_duplicate": 9
+  },
+  "quality_flags": {
+    "exact_duplicate": 9,
+    "long_clip_segmented": 62,
+    "too_short": 57,
+    "cross_label_duplicate": 10
+  }
+}

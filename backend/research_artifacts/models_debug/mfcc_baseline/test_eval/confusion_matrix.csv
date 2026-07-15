@@ -1,0 +1,7 @@
+,angry,disgust,fear,happy,neutral,sad
+angry,0,21,2,0,1,0
+disgust,0,13,3,0,1,0
+fear,0,10,2,0,3,0
+happy,0,22,1,0,1,0
+neutral,1,29,4,1,1,0
+sad,0,6,6,0,1,0

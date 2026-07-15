@@ -1,0 +1,12 @@
+{
+  "train_size": 0.7,
+  "val_size": 0.15,
+  "test_size": 0.15,
+  "random_state": 42,
+  "scarce_class_min_groups": 3,
+  "scarce_labels_train_only": [
+    "hindi__sad"
+  ],
+  "n_source_groups": 13366,
+  "n_segment_rows": 15762
+}

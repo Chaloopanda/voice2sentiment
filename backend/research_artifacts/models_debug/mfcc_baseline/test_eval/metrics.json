@@ -1,0 +1,58 @@
+{
+  "accuracy": 0.12403100775193798,
+  "macro_f1": 0.06450094161958568,
+  "weighted_f1": 0.05581634237527024,
+  "avg_prediction_time_seconds": 0.004944391028825627,
+  "n_samples": 129,
+  "classification_report": {
+    "angry": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 24.0
+    },
+    "disgust": {
+      "precision": 0.12871287128712872,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.22033898305084745,
+      "support": 17.0
+    },
+    "fear": {
+      "precision": 0.1111111111111111,
+      "recall": 0.13333333333333333,
+      "f1-score": 0.12121212121212122,
+      "support": 15.0
+    },
+    "happy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 24.0
+    },
+    "neutral": {
+      "precision": 0.125,
+      "recall": 0.027777777777777776,
+      "f1-score": 0.045454545454545456,
+      "support": 36.0
+    },
+    "sad": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 13.0
+    },
+    "accuracy": 0.12403100775193798,
+    "macro avg": {
+      "precision": 0.0608039970663733,
+      "recall": 0.1543028322440087,
+      "f1-score": 0.06450094161958568,
+      "support": 129.0
+    },
+    "weighted avg": {
+      "precision": 0.06476577890347175,
+      "recall": 0.12403100775193798,
+      "f1-score": 0.05581634237527024,
+      "support": 129.0
+    }
+  }
+}

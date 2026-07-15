@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+
+# Environment Variables/Secrets
+.env
+
+# Python specific exclusions
+__pycache__/
+*.pyc
+demo/
+backend/research_artifacts/feature_cache/
+backend/research_artifacts/ssl_cache/
+backend/research_artifacts/models/
+backend/research_artifacts/fusion/*.pkl
+
+# Binary executables
+cloudflared-windows-amd64.exe
+DOCUMENTATION.txt

@@ -1,0 +1,16 @@
+{
+  "keras": {
+    "model_size_mb": 6.879094123840332,
+    "n_samples": 64,
+    "total_seconds": 0.4985334873199463,
+    "avg_seconds": 0.007789585739374161
+  },
+  "tflite_dynamic": {
+    "model_size_mb": 0.6102066040039062,
+    "n_samples": 64,
+    "total_seconds": 0.3823850154876709,
+    "avg_seconds": 0.005974765866994858
+  },
+  "model": "backend\\research_artifacts\\models\\logmel_bilstm\\best_model.keras",
+  "tflite_model": "backend\\research_artifacts\\models\\logmel_bilstm\\best_model.dynamic.tflite"
+}

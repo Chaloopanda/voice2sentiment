@@ -1,0 +1,67 @@
+{
+  "n_samples": 2387,
+  "action_distribution": {
+    "audio_only": 1886,
+    "text_only": 139,
+    "weighted_fusion": 5,
+    "abstain_low_reliability": 357
+  },
+  "avg_oracle_reward": 0.8609313626253452,
+  "emotion_report_after_policy": {
+    "angry": {
+      "precision": 0.843558282208589,
+      "recall": 0.8017492711370262,
+      "f1-score": 0.8221225710014948,
+      "support": 343.0
+    },
+    "disgust": {
+      "precision": 0.8010471204188482,
+      "recall": 0.523972602739726,
+      "f1-score": 0.6335403726708074,
+      "support": 292.0
+    },
+    "fear": {
+      "precision": 0.731404958677686,
+      "recall": 0.5784313725490197,
+      "f1-score": 0.6459854014598541,
+      "support": 306.0
+    },
+    "happy": {
+      "precision": 0.7198795180722891,
+      "recall": 0.6713483146067416,
+      "f1-score": 0.6947674418604651,
+      "support": 356.0
+    },
+    "neutral": {
+      "precision": 0.7390029325513197,
+      "recall": 0.9692307692307692,
+      "f1-score": 0.8386023294509152,
+      "support": 780.0
+    },
+    "sad": {
+      "precision": 0.6996336996336996,
+      "recall": 0.6161290322580645,
+      "f1-score": 0.6552315608919382,
+      "support": 310.0
+    },
+    "accuracy": 0.7503142019271052,
+    "macro avg": {
+      "precision": 0.7557544185937387,
+      "recall": 0.6934768937535578,
+      "f1-score": 0.7150416128892458,
+      "support": 2387.0
+    },
+    "weighted avg": {
+      "precision": 0.7526778424907553,
+      "recall": 0.7503142019271052,
+      "f1-score": 0.7411906885926451,
+      "support": 2387.0
+    }
+  },
+  "chosen_policy_distribution": {
+    "audio_only": 1455,
+    "abstain_low_reliability": 617,
+    "text_only": 310,
+    "weighted_fusion": 5
+  }
+}

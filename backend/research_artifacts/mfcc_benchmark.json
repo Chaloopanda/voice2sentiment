@@ -1,0 +1,16 @@
+{
+  "keras": {
+    "model_size_mb": 1.2095727920532227,
+    "n_samples": 64,
+    "total_seconds": 0.269564151763916,
+    "avg_seconds": 0.004211939871311188
+  },
+  "tflite_dynamic": {
+    "model_size_mb": 0.1099700927734375,
+    "n_samples": 64,
+    "total_seconds": 0.013020038604736328,
+    "avg_seconds": 0.00020343810319900513
+  },
+  "model": "backend\\research_artifacts\\models\\mfcc_baseline\\best_model.keras",
+  "tflite_model": "backend\\research_artifacts\\models\\mfcc_baseline\\best_model.dynamic.tflite"
+}

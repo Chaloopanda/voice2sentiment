@@ -1,0 +1,29 @@
+# --- GPU / Machine Learning ---
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.1+cu121
+torchvision==0.18.1+cu121
+torchaudio==2.3.1+cu121
+tensorflow
+faster-whisper
+scikit-learn
+pandas
+matplotlib
+tqdm
+transformers
+
+# --- Audio Processing ---
+librosa==0.10.1
+numpy==1.26.2
+pydub
+audioread==3.0.1
+soundfile==0.12.1
+
+# --- Web Framework ---
+fastapi==0.104.1
+uvicorn[standard]==0.24.0.post1
+python-multipart
+pydantic
+
+# --- APIs and Config ---
+python-dotenv==1.0.0
+google-genai
