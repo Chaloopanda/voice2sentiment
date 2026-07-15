@@ -238,12 +238,6 @@ audio_api_backend/
 
 ---
 
-## 📄 License
-
-Built by **Aditya Choudhary**
-
----
-
 ## 🆘 Troubleshooting
 
 | Issue | Solution |
